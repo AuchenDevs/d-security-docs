@@ -1,7 +1,7 @@
 input: .
 output: .retype
 
-url: docs.example.com # Use your website address here
+url: docs.d-sec.auchen.net # Use your website address here
 
 start:
   # Uncomment the next line to try Retype Pro features
@@ -12,9 +12,9 @@ branding:
   label: Docs
 
 links:
-- text: Getting Started
-  link: https://retype.com/guides/getting-started/
-- text: Discord Support
-  link: https://discord.gg/mJdc7Ep67z
+  - text: Top.gg
+    link: https://top.gg/bot/1031537502017826826
+  - text: Discord Support
+    link: https://discord.gg/mJdc7Ep67z
 footer:
   copyright: "&copy; Copyright {{ year }}. All rights reserved."

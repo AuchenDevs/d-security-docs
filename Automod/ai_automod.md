@@ -27,7 +27,7 @@ This module scans all text messages in search of any harmful content. It can be 
 -![]({DC694DA3-42EB-40DE-8D9F-37ADE28CD1D5}.png)
 
 ||| Light
-Priories manual approbation (enabled by setting a `Manual Approvement channel`), allows swearing and light insults
+Priories manual approval (enabled by setting a `Manual Approval channel`), allows swearing and light insults
 ||| Medium
 A balance between both, swearing is allowed while heavy insults are flagged
 ||| Strict
@@ -38,9 +38,9 @@ Gives the power to flag most harmful content, in case you want clean environment
 <br clear="both" />
 
 
-### Manual-approbation
-In `Medium` and `Light` presets it is common to see messages pending for manual approbation. It is meant for messages that are not 100% sure of its nature, so instead of automatically taking action, lets the moderator take action.
--![The manual approbation report]({CEB3A9FD-28DE-434A-A9CC-886A3A7013A3}.png)
+### Manual-approval
+In `Medium` and `Light` presets it is common to see messages pending for manual approval. It is meant for messages that are not 100% sure of its nature, so instead of automatically taking action, lets the moderator take action.
+-![The manual approval report]({CEB3A9FD-28DE-434A-A9CC-886A3A7013A3}.png)
 <br clear="both" />
 
 [!badge variant="info" icon="person" text="Moderators"], can add a verdict to these reports by clicking on [!badge Add verdict]. Inside it there's few modules
