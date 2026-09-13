@@ -1,0 +1,33 @@
+﻿# Home
+
+> Welcome to D-Security's docs! Here you will find relevant information to help you to set up the bot and use it
+
+- [Home](https://docs.d-sec.auchen.net/home.md): Home
+- [Setup](https://docs.d-sec.auchen.net/setup.md): To start protecting your server, you must first add the bot. You can do this by using this invitation
+- [Automod](https://docs.d-sec.auchen.net/automod/index.md): The main point of D-Security is to protect your discord server with the minimal user input required. This is done by the Automod module, which is followed by different sub-modules.
+- [Joingate](https://docs.d-sec.auchen.net/joingate/index.md): As same as Automod Module, the point of Joingate is to protect your discord server with the minimal user input required.
+- [DM Lock](https://docs.d-sec.auchen.net/dmlock.md): This module maintains the DM Lock state forever, bypassing Discord's 24h limit.
+- [Verification Safety](https://docs.d-sec.auchen.net/warning.md): An Auchen Guide to spot on scams and protect against them
+
+## Automod
+
+- [AI Automod](https://docs.d-sec.auchen.net/automod/ai_automod.md): Automatically moderates messages the text messages in search of any harmful content.
+- [Anti Invites](https://docs.d-sec.auchen.net/automod/anti_invites.md): Disallow users from sending any Discord server invitation
+- [Anti Links](https://docs.d-sec.auchen.net/automod/anti_links.md): Restricts the possibility to send any link
+- [Anti Scams](https://docs.d-sec.auchen.net/automod/anti_scams_ocr.md): Scans sent images in search of harmful content (such as the Crypto Casino)
+- [Attachment whitelist](https://docs.d-sec.auchen.net/automod/attachment_whitelist.md): Allow only certain type of attachments to be sent
+- [Chat Automod](https://docs.d-sec.auchen.net/automod/chat_automod.md): Automatically moderates the chat with a heat-based system
+- [Google's malware/phishing detector](https://docs.d-sec.auchen.net/automod/google_safe_browsing.md): Checks if a sent URL is malicious
+- [Image NSFW Filter](https://docs.d-sec.auchen.net/automod/image_scan.md): Checks if a sent image may contain adult content
+- [Invite +18 SCAM detector:](https://docs.d-sec.auchen.net/automod/invite_scam_detector.md): Detects malicious Discord Server invitations (scams...)
+- [IP Logger:](https://docs.d-sec.auchen.net/automod/ip_logger.md): Prohibits users from sending urls with IP trackers
+- [Phishing Similarity Filter](https://docs.d-sec.auchen.net/automod/phishing_similarity.md): Look for malicious URLs impersonating websites like steam, discord...
+- [Shady Urls](https://docs.d-sec.auchen.net/automod/shady_urls.md): Checks for malicious URLs like malware or phishing from several Databases
+- [dit Timeout](https://docs.d-sec.auchen.net/automod/edit_timeout.md): Automatically deletes edited messages a long time ago to avoid fake reports
+
+## Joingate
+
+- [Bot Addition](https://docs.d-sec.auchen.net/joingate/bot_addition.md): Automatically kicks added bots by unauthorised users
+- [Suspicious Accounts](https://docs.d-sec.auchen.net/joingate/suspicous_accounts.md): Automatically kicks accounts marked as suspicious or spammers by Discord
+- [Join Reputation](https://docs.d-sec.auchen.net/joingate/join_reputation.md): Creates a rating of reputation for each new user on join. Requires a global logs channel enabled
+- [Verified Bots Only](https://docs.d-sec.auchen.net/joingate/verified_bots_only.md): Automatically kicks unverified bots from the server on joining.

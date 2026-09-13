@@ -1,0 +1,219 @@
+{
+  "version": "4.6.0",
+  "created": "2026-06-01T16:31:26Z",
+  "files": [
+    {
+      "path": ".nojekyll"
+    },
+    {
+      "path": "404.html"
+    },
+    {
+      "path": "automod\\ai_automod.md"
+    },
+    {
+      "path": "automod\\ai_automod\\index.html"
+    },
+    {
+      "path": "automod\\anti_invites.md"
+    },
+    {
+      "path": "automod\\anti_invites\\index.html"
+    },
+    {
+      "path": "automod\\anti_links.md"
+    },
+    {
+      "path": "automod\\anti_links\\index.html"
+    },
+    {
+      "path": "automod\\anti_scams_ocr.md"
+    },
+    {
+      "path": "automod\\anti_scams_ocr\\index.html"
+    },
+    {
+      "path": "automod\\attachment_whitelist.md"
+    },
+    {
+      "path": "automod\\attachment_whitelist\\index.html"
+    },
+    {
+      "path": "automod\\ceb3a9fd-28de-434a-a9cc-886a3a7013a3.png"
+    },
+    {
+      "path": "automod\\chat_automod.md"
+    },
+    {
+      "path": "automod\\chat_automod\\index.html"
+    },
+    {
+      "path": "automod\\dc694da3-42eb-40de-8d9f-37ade28cd1d5.png"
+    },
+    {
+      "path": "automod\\edit_timeout.md"
+    },
+    {
+      "path": "automod\\edit_timeout\\index.html"
+    },
+    {
+      "path": "automod\\google_safe_browsing.md"
+    },
+    {
+      "path": "automod\\google_safe_browsing\\index.html"
+    },
+    {
+      "path": "automod\\image_scan.md"
+    },
+    {
+      "path": "automod\\image_scan\\index.html"
+    },
+    {
+      "path": "automod\\image.png"
+    },
+    {
+      "path": "automod\\index.html"
+    },
+    {
+      "path": "automod\\index.md"
+    },
+    {
+      "path": "automod\\invite_scam_detector.md"
+    },
+    {
+      "path": "automod\\invite_scam_detector\\index.html"
+    },
+    {
+      "path": "automod\\ip_logger.md"
+    },
+    {
+      "path": "automod\\ip_logger\\index.html"
+    },
+    {
+      "path": "automod\\phishing_similarity.md"
+    },
+    {
+      "path": "automod\\phishing_similarity\\index.html"
+    },
+    {
+      "path": "automod\\shady_urls.md"
+    },
+    {
+      "path": "automod\\shady_urls\\index.html"
+    },
+    {
+      "path": "automod\\wick_qr.png"
+    },
+    {
+      "path": "CNAME"
+    },
+    {
+      "path": "dmlock.md"
+    },
+    {
+      "path": "dmlock\\index.html"
+    },
+    {
+      "path": "home.md"
+    },
+    {
+      "path": "index.html"
+    },
+    {
+      "path": "joingate\\bot_addition.md"
+    },
+    {
+      "path": "joingate\\bot_addition\\index.html"
+    },
+    {
+      "path": "joingate\\index.html"
+    },
+    {
+      "path": "joingate\\index.md"
+    },
+    {
+      "path": "joingate\\join_reputation.md"
+    },
+    {
+      "path": "joingate\\join_reputation\\index.html"
+    },
+    {
+      "path": "joingate\\suspicous_accounts.md"
+    },
+    {
+      "path": "joingate\\suspicous_accounts\\index.html"
+    },
+    {
+      "path": "joingate\\verified_bots_only.md"
+    },
+    {
+      "path": "joingate\\verified_bots_only\\index.html"
+    },
+    {
+      "path": "llms.txt"
+    },
+    {
+      "path": "pasted-image-20260526223905.png"
+    },
+    {
+      "path": "pasted-image-20260601143757.png"
+    },
+    {
+      "path": "resources\\css\\retype.css"
+    },
+    {
+      "path": "resources\\fonts\\Inter-italic-latin-var.woff2"
+    },
+    {
+      "path": "resources\\fonts\\Inter-roman-latin-var.woff2"
+    },
+    {
+      "path": "resources\\js\\config.js"
+    },
+    {
+      "path": "resources\\js\\instagram.js"
+    },
+    {
+      "path": "resources\\js\\lunr.js"
+    },
+    {
+      "path": "resources\\js\\retype.js"
+    },
+    {
+      "path": "resources\\js\\search.json"
+    },
+    {
+      "path": "resources\\lunr.js.LICENSE.txt"
+    },
+    {
+      "path": "resources\\mermaid.js.LICENSE.txt"
+    },
+    {
+      "path": "resources\\prism.js.LICENSE.txt"
+    },
+    {
+      "path": "resources\\retype.js.LICENSE.txt"
+    },
+    {
+      "path": "resources\\retype.LICENSE.txt"
+    },
+    {
+      "path": "robots.txt"
+    },
+    {
+      "path": "setup.md"
+    },
+    {
+      "path": "setup\\index.html"
+    },
+    {
+      "path": "sitemap.xml"
+    },
+    {
+      "path": "warning.md"
+    },
+    {
+      "path": "warning\\index.html"
+    }
+  ]
+}
