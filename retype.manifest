@@ -1,6 +1,6 @@
 {
   "version": "4.6.0",
-  "created": "2026-06-01T16:31:26Z",
+  "created": "2026-11-28T23:27:42Z",
   "files": [
     {
       "path": ".nojekyll"
@@ -9,100 +9,270 @@
       "path": "404.html"
     },
     {
-      "path": "automod\\ai_automod.md"
+      "path": "administration/antinuke.md"
     },
     {
-      "path": "automod\\ai_automod\\index.html"
+      "path": "administration/antinuke/index.html"
     },
     {
-      "path": "automod\\anti_invites.md"
+      "path": "administration/index.html"
     },
     {
-      "path": "automod\\anti_invites\\index.html"
+      "path": "administration/index.md"
     },
     {
-      "path": "automod\\anti_links.md"
+      "path": "administration/logs.md"
     },
     {
-      "path": "automod\\anti_links\\index.html"
+      "path": "administration/logs/index.html"
     },
     {
-      "path": "automod\\anti_scams_ocr.md"
+      "path": "administration/rank.md"
     },
     {
-      "path": "automod\\anti_scams_ocr\\index.html"
+      "path": "administration/rank/index.html"
     },
     {
-      "path": "automod\\attachment_whitelist.md"
+      "path": "administration/slowmode.md"
     },
     {
-      "path": "automod\\attachment_whitelist\\index.html"
+      "path": "administration/slowmode/index.html"
     },
     {
-      "path": "automod\\ceb3a9fd-28de-434a-a9cc-886a3a7013a3.png"
+      "path": "automod/ai_automod.md"
     },
     {
-      "path": "automod\\chat_automod.md"
+      "path": "automod/ai_automod/index.html"
     },
     {
-      "path": "automod\\chat_automod\\index.html"
+      "path": "automod/anti_impersonation.md"
     },
     {
-      "path": "automod\\dc694da3-42eb-40de-8d9f-37ade28cd1d5.png"
+      "path": "automod/anti_impersonation/index.html"
     },
     {
-      "path": "automod\\edit_timeout.md"
+      "path": "automod/anti_invites.md"
     },
     {
-      "path": "automod\\edit_timeout\\index.html"
+      "path": "automod/anti_invites/index.html"
     },
     {
-      "path": "automod\\google_safe_browsing.md"
+      "path": "automod/anti_links.md"
     },
     {
-      "path": "automod\\google_safe_browsing\\index.html"
+      "path": "automod/anti_links/index.html"
     },
     {
-      "path": "automod\\image_scan.md"
+      "path": "automod/anti_scam_bots.md"
     },
     {
-      "path": "automod\\image_scan\\index.html"
+      "path": "automod/anti_scam_bots/index.html"
     },
     {
-      "path": "automod\\image.png"
+      "path": "automod/anti_scams_ocr.md"
     },
     {
-      "path": "automod\\index.html"
+      "path": "automod/anti_scams_ocr/index.html"
     },
     {
-      "path": "automod\\index.md"
+      "path": "automod/attachment_whitelist.md"
     },
     {
-      "path": "automod\\invite_scam_detector.md"
+      "path": "automod/attachment_whitelist/index.html"
     },
     {
-      "path": "automod\\invite_scam_detector\\index.html"
+      "path": "automod/ceb3a9fd-28de-434a-a9cc-886a3a7013a3.png"
     },
     {
-      "path": "automod\\ip_logger.md"
+      "path": "automod/chat_automod.md"
     },
     {
-      "path": "automod\\ip_logger\\index.html"
+      "path": "automod/chat_automod/index.html"
     },
     {
-      "path": "automod\\phishing_similarity.md"
+      "path": "automod/dc694da3-42eb-40de-8d9f-37ade28cd1d5.png"
     },
     {
-      "path": "automod\\phishing_similarity\\index.html"
+      "path": "automod/edit_timeout.md"
     },
     {
-      "path": "automod\\shady_urls.md"
+      "path": "automod/edit_timeout/index.html"
     },
     {
-      "path": "automod\\shady_urls\\index.html"
+      "path": "automod/google_safe_browsing.md"
     },
     {
-      "path": "automod\\wick_qr.png"
+      "path": "automod/google_safe_browsing/index.html"
+    },
+    {
+      "path": "automod/image_scan.md"
+    },
+    {
+      "path": "automod/image_scan/index.html"
+    },
+    {
+      "path": "automod/image.png"
+    },
+    {
+      "path": "automod/index.html"
+    },
+    {
+      "path": "automod/index.md"
+    },
+    {
+      "path": "automod/invite_scam_detector.md"
+    },
+    {
+      "path": "automod/invite_scam_detector/index.html"
+    },
+    {
+      "path": "automod/ip_logger.md"
+    },
+    {
+      "path": "automod/ip_logger/index.html"
+    },
+    {
+      "path": "automod/phishing_similarity.md"
+    },
+    {
+      "path": "automod/phishing_similarity/index.html"
+    },
+    {
+      "path": "automod/shady_urls.md"
+    },
+    {
+      "path": "automod/shady_urls/index.html"
+    },
+    {
+      "path": "automod/wick_qr.png"
+    },
+    {
+      "path": "automod\\ai_automod.md",
+      "old": true
+    },
+    {
+      "path": "automod\\ai_automod\\index.html",
+      "old": true
+    },
+    {
+      "path": "automod\\anti_invites.md",
+      "old": true
+    },
+    {
+      "path": "automod\\anti_invites\\index.html",
+      "old": true
+    },
+    {
+      "path": "automod\\anti_links.md",
+      "old": true
+    },
+    {
+      "path": "automod\\anti_links\\index.html",
+      "old": true
+    },
+    {
+      "path": "automod\\anti_scams_ocr.md",
+      "old": true
+    },
+    {
+      "path": "automod\\anti_scams_ocr\\index.html",
+      "old": true
+    },
+    {
+      "path": "automod\\attachment_whitelist.md",
+      "old": true
+    },
+    {
+      "path": "automod\\attachment_whitelist\\index.html",
+      "old": true
+    },
+    {
+      "path": "automod\\ceb3a9fd-28de-434a-a9cc-886a3a7013a3.png",
+      "old": true
+    },
+    {
+      "path": "automod\\chat_automod.md",
+      "old": true
+    },
+    {
+      "path": "automod\\chat_automod\\index.html",
+      "old": true
+    },
+    {
+      "path": "automod\\dc694da3-42eb-40de-8d9f-37ade28cd1d5.png",
+      "old": true
+    },
+    {
+      "path": "automod\\edit_timeout.md",
+      "old": true
+    },
+    {
+      "path": "automod\\edit_timeout\\index.html",
+      "old": true
+    },
+    {
+      "path": "automod\\google_safe_browsing.md",
+      "old": true
+    },
+    {
+      "path": "automod\\google_safe_browsing\\index.html",
+      "old": true
+    },
+    {
+      "path": "automod\\image_scan.md",
+      "old": true
+    },
+    {
+      "path": "automod\\image_scan\\index.html",
+      "old": true
+    },
+    {
+      "path": "automod\\image.png",
+      "old": true
+    },
+    {
+      "path": "automod\\index.html",
+      "old": true
+    },
+    {
+      "path": "automod\\index.md",
+      "old": true
+    },
+    {
+      "path": "automod\\invite_scam_detector.md",
+      "old": true
+    },
+    {
+      "path": "automod\\invite_scam_detector\\index.html",
+      "old": true
+    },
+    {
+      "path": "automod\\ip_logger.md",
+      "old": true
+    },
+    {
+      "path": "automod\\ip_logger\\index.html",
+      "old": true
+    },
+    {
+      "path": "automod\\phishing_similarity.md",
+      "old": true
+    },
+    {
+      "path": "automod\\phishing_similarity\\index.html",
+      "old": true
+    },
+    {
+      "path": "automod\\shady_urls.md",
+      "old": true
+    },
+    {
+      "path": "automod\\shady_urls\\index.html",
+      "old": true
+    },
+    {
+      "path": "automod\\wick_qr.png",
+      "old": true
     },
     {
       "path": "CNAME"
@@ -111,7 +281,11 @@
       "path": "dmlock.md"
     },
     {
-      "path": "dmlock\\index.html"
+      "path": "dmlock/index.html"
+    },
+    {
+      "path": "dmlock\\index.html",
+      "old": true
     },
     {
       "path": "home.md"
@@ -120,37 +294,143 @@
       "path": "index.html"
     },
     {
-      "path": "joingate\\bot_addition.md"
+      "path": "joingate/bot_addition.md"
     },
     {
-      "path": "joingate\\bot_addition\\index.html"
+      "path": "joingate/bot_addition/index.html"
     },
     {
-      "path": "joingate\\index.html"
+      "path": "joingate/index.html"
     },
     {
-      "path": "joingate\\index.md"
+      "path": "joingate/index.md"
     },
     {
-      "path": "joingate\\join_reputation.md"
+      "path": "joingate/join_reputation.md"
     },
     {
-      "path": "joingate\\join_reputation\\index.html"
+      "path": "joingate/join_reputation/index.html"
     },
     {
-      "path": "joingate\\suspicous_accounts.md"
+      "path": "joingate/suspicous_accounts.md"
     },
     {
-      "path": "joingate\\suspicous_accounts\\index.html"
+      "path": "joingate/suspicous_accounts/index.html"
     },
     {
-      "path": "joingate\\verified_bots_only.md"
+      "path": "joingate/verified_bots_only.md"
     },
     {
-      "path": "joingate\\verified_bots_only\\index.html"
+      "path": "joingate/verified_bots_only/index.html"
+    },
+    {
+      "path": "joingate\\bot_addition.md",
+      "old": true
+    },
+    {
+      "path": "joingate\\bot_addition\\index.html",
+      "old": true
+    },
+    {
+      "path": "joingate\\index.html",
+      "old": true
+    },
+    {
+      "path": "joingate\\index.md",
+      "old": true
+    },
+    {
+      "path": "joingate\\join_reputation.md",
+      "old": true
+    },
+    {
+      "path": "joingate\\join_reputation\\index.html",
+      "old": true
+    },
+    {
+      "path": "joingate\\suspicous_accounts.md",
+      "old": true
+    },
+    {
+      "path": "joingate\\suspicous_accounts\\index.html",
+      "old": true
+    },
+    {
+      "path": "joingate\\verified_bots_only.md",
+      "old": true
+    },
+    {
+      "path": "joingate\\verified_bots_only\\index.html",
+      "old": true
     },
     {
       "path": "llms.txt"
+    },
+    {
+      "path": "moderation/audit.md"
+    },
+    {
+      "path": "moderation/audit/index.html"
+    },
+    {
+      "path": "moderation/ban.md"
+    },
+    {
+      "path": "moderation/ban/index.html"
+    },
+    {
+      "path": "moderation/case.md"
+    },
+    {
+      "path": "moderation/case/index.html"
+    },
+    {
+      "path": "moderation/honeypot.md"
+    },
+    {
+      "path": "moderation/honeypot/index.html"
+    },
+    {
+      "path": "moderation/index.html"
+    },
+    {
+      "path": "moderation/index.md"
+    },
+    {
+      "path": "moderation/kick.md"
+    },
+    {
+      "path": "moderation/kick/index.html"
+    },
+    {
+      "path": "moderation/purge.md"
+    },
+    {
+      "path": "moderation/purge/index.html"
+    },
+    {
+      "path": "moderation/quarantine.md"
+    },
+    {
+      "path": "moderation/quarantine/index.html"
+    },
+    {
+      "path": "moderation/sanitize.md"
+    },
+    {
+      "path": "moderation/sanitize/index.html"
+    },
+    {
+      "path": "moderation/timeout.md"
+    },
+    {
+      "path": "moderation/timeout/index.html"
+    },
+    {
+      "path": "moderation/whitelist.md"
+    },
+    {
+      "path": "moderation/whitelist/index.html"
     },
     {
       "path": "pasted-image-20260526223905.png"
@@ -159,43 +439,95 @@
       "path": "pasted-image-20260601143757.png"
     },
     {
-      "path": "resources\\css\\retype.css"
+      "path": "resources/css/retype.css"
     },
     {
-      "path": "resources\\fonts\\Inter-italic-latin-var.woff2"
+      "path": "resources/fonts/Inter-italic-latin-var.woff2"
     },
     {
-      "path": "resources\\fonts\\Inter-roman-latin-var.woff2"
+      "path": "resources/fonts/Inter-roman-latin-var.woff2"
     },
     {
-      "path": "resources\\js\\config.js"
+      "path": "resources/js/config.js"
     },
     {
-      "path": "resources\\js\\instagram.js"
+      "path": "resources/js/instagram.js"
     },
     {
-      "path": "resources\\js\\lunr.js"
+      "path": "resources/js/lunr.js"
     },
     {
-      "path": "resources\\js\\retype.js"
+      "path": "resources/js/retype.js"
     },
     {
-      "path": "resources\\js\\search.json"
+      "path": "resources/js/search.json"
     },
     {
-      "path": "resources\\lunr.js.LICENSE.txt"
+      "path": "resources/lunr.js.LICENSE.txt"
     },
     {
-      "path": "resources\\mermaid.js.LICENSE.txt"
+      "path": "resources/mermaid.js.LICENSE.txt"
     },
     {
-      "path": "resources\\prism.js.LICENSE.txt"
+      "path": "resources/prism.js.LICENSE.txt"
     },
     {
-      "path": "resources\\retype.js.LICENSE.txt"
+      "path": "resources/retype.js.LICENSE.txt"
     },
     {
-      "path": "resources\\retype.LICENSE.txt"
+      "path": "resources/retype.LICENSE.txt"
+    },
+    {
+      "path": "resources\\css\\retype.css",
+      "old": true
+    },
+    {
+      "path": "resources\\fonts\\Inter-italic-latin-var.woff2",
+      "old": true
+    },
+    {
+      "path": "resources\\fonts\\Inter-roman-latin-var.woff2",
+      "old": true
+    },
+    {
+      "path": "resources\\js\\config.js",
+      "old": true
+    },
+    {
+      "path": "resources\\js\\instagram.js",
+      "old": true
+    },
+    {
+      "path": "resources\\js\\lunr.js",
+      "old": true
+    },
+    {
+      "path": "resources\\js\\retype.js",
+      "old": true
+    },
+    {
+      "path": "resources\\js\\search.json",
+      "old": true
+    },
+    {
+      "path": "resources\\lunr.js.LICENSE.txt",
+      "old": true
+    },
+    {
+      "path": "resources\\mermaid.js.LICENSE.txt",
+      "old": true
+    },
+    {
+      "path": "resources\\prism.js.LICENSE.txt",
+      "old": true
+    },
+    {
+      "path": "resources\\retype.js.LICENSE.txt",
+      "old": true
+    },
+    {
+      "path": "resources\\retype.LICENSE.txt",
+      "old": true
     },
     {
       "path": "robots.txt"
@@ -204,16 +536,72 @@
       "path": "setup.md"
     },
     {
-      "path": "setup\\index.html"
+      "path": "setup/index.html"
+    },
+    {
+      "path": "setup\\index.html",
+      "old": true
     },
     {
       "path": "sitemap.xml"
     },
     {
+      "path": "useful/2fa.md"
+    },
+    {
+      "path": "useful/2fa/index.html"
+    },
+    {
+      "path": "useful/index.html"
+    },
+    {
+      "path": "useful/index.md"
+    },
+    {
+      "path": "useful/performance.md"
+    },
+    {
+      "path": "useful/performance/index.html"
+    },
+    {
+      "path": "useful/verify.md"
+    },
+    {
+      "path": "useful/verify/index.html"
+    },
+    {
+      "path": "verification/captcha.md"
+    },
+    {
+      "path": "verification/captcha/index.html"
+    },
+    {
+      "path": "verification/click.md"
+    },
+    {
+      "path": "verification/click/index.html"
+    },
+    {
+      "path": "verification/index.html"
+    },
+    {
+      "path": "verification/index.md"
+    },
+    {
+      "path": "verification/web_captcha.md"
+    },
+    {
+      "path": "verification/web_captcha/index.html"
+    },
+    {
       "path": "warning.md"
     },
     {
-      "path": "warning\\index.html"
+      "path": "warning/index.html"
+    },
+    {
+      "path": "warning\\index.html",
+      "old": true
     }
   ]
 }
